@@ -104,7 +104,7 @@ function initPage() {
   if(hero) {
     const slides=[['classico-black','FOOTBALL','Classico FG'],['liberte-pink','FUTSAL','Catalyst Liberte V6 IN'],['hyperglide','RUNNING','Hyperglide Charizard']];
     let current=0; const dots=$$('.dot');
-    function show(i){current=(i+slides.length)%slides.length; const [image,category,name]=slides[current];hero.src='images/'+image+'.webp';hero.alt='Ortuseight '+name;$('#heroCategory').textContent=category;$('#heroName').textContent=name;hero.classList.remove('changed');void hero.offsetWidth;hero.classList.add('changed');dots.forEach((d,j)=>{d.classList.toggle('selected',j===current);d.setAttribute('aria-pressed',String(j===current));});}
+    function show(i){current=(i+slides.length)%slides.length; const [image,category,name]=slides[current];hero.src=image+'.webp';hero.alt='Ortuseight '+name;$('#heroCategory').textContent=category;$('#heroName').textContent=name;hero.classList.remove('changed');void hero.offsetWidth;hero.classList.add('changed');dots.forEach((d,j)=>{d.classList.toggle('selected',j===current);d.setAttribute('aria-pressed',String(j===current));});}
     $('#prevSlide').addEventListener('click',()=>show(current-1));$('#nextSlide').addEventListener('click',()=>show(current+1));
     dots.forEach(d=>d.addEventListener('click',()=>show(Number(d.dataset.slide))));
     $('#discover').addEventListener('click',()=>$('#aboutModal').showModal());
@@ -284,10 +284,10 @@ function initTeamProfiles(){
   const dialog=$('#teamDialog');
   if(!dialog)return;
   const profiles={
-    muiz:{name:'Muhammad Ilham Muiz Bin Supian Hadi',photo:'images/team-muiz.webp',alt:'Photo of Muhammad Ilham Muiz Bin Supian Hadi'},
-    andik:{name:'Andik Aiman Hakimi Bin Mohd Afis',photo:'images/team-andik.webp',alt:'Photo of Andik Aiman Hakimi Bin Mohd Afis'},
-    qeela:{name:'Raja Nur Aqeelah Bt Raja Zulkifli',photo:'images/team-qeela.webp',alt:'Photo of Raja Nur Aqeelah Bt Raja Zulkifli'},
-    dani:{name:'Dania Athirah Bt Dahlan Bahrin',photo:'images/team-dani.webp',alt:'Photo of Dania Athirah Bt Dahlan Bahrin'}
+    muiz:{name:'Muhammad Ilham Muiz Bin Supian Hadi',photo:'team-muiz.webp',alt:'Photo of Muhammad Ilham Muiz Bin Supian Hadi'},
+    andik:{name:'Andik Aiman Hakimi Bin Mohd Afis',photo:'team-andik.webp',alt:'Photo of Andik Aiman Hakimi Bin Mohd Afis'},
+    qeela:{name:'Raja Nur Aqeelah Bt Raja Zulkifli',photo:'team-qeela.webp',alt:'Photo of Raja Nur Aqeelah Bt Raja Zulkifli'},
+    dani:{name:'Dania Athirah Bt Dahlan Bahrin',photo:'team-dani.webp',alt:'Photo of Dania Athirah Bt Dahlan Bahrin'}
   };
   $$('[data-team-profile]').forEach(card=>card.addEventListener('click',()=>{
     const profile=profiles[card.dataset.teamProfile];
