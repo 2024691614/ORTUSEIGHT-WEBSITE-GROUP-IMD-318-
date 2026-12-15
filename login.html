@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ortuseight | Member Login</title>
+    <meta name="description" content="Student project member login and session-only product shortlist.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="script.js" defer></script>
+  <link rel="icon" type="image/png" href="images/ortuseight-logo.png">
+</head>
+
+<body id="top"><a class="skip" href="#main">Skip to content</a>
+
+
+    <header>
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand-logo" href="index.html" aria-label="Ortuseight home"><img src="images/ortuseight-logo.png" alt="Ortuseight"><span class="brand-text">ortuseight<small>SPORTS COLLECTION</small></span></a>
+    <a id="memberLink" class="access member-entry" href="login.html">Log in</a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+    <div class="nav-links"><a href="index.html" >Home</a>
+<a href="products.html">Products &amp; Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="promotion.html">Promotion</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a></div>
+    <button id="musicToggle" class="access music-toggle" type="button" aria-pressed="false" title="Play or pause background music">♫ Play</button>
+    <audio id="siteMusic" src="soundtrack.wav" preload="auto" loop autoplay></audio>
+    
+  </nav>
+  <div class="utility-bar"><div class="wrap utility-inner">
+    <span class="clock-label">Malaysia time <time id="siteClock">--:--:--</time></span>
+    <div class="a11y-controls"><button id="siteSearchBtn" class="access" type="button" aria-haspopup="dialog">Search</button><button id="noticeBtn" class="access notice-btn" type="button" aria-haspopup="dialog">Notifications <span id="noticeCount">2</span></button><button id="textSize" class="access" aria-pressed="false" title="Increase text size">A+</button>
+    <button id="contrastToggle" class="access" aria-pressed="false">Contrast</button>
+    <button id="textOnlyToggle" class="access" aria-pressed="false">Text only</button></div>
+  </div></div>
+</header>
+    <main id="main" class="wrap member-page"><section class="member-card"><div class="member-intro"><p class="kicker">MEMBER AREA</p><h1>Welcome to the club.</h1><p>Sign in to keep a shortlist of products you like.</p><img src="images/classico-black.webp" alt="Ortuseight football boot"></div><div class="member-panel"><div id="loginPane"><h2>Member Login</h2><p class="login-intro">Enter your assigned project credentials to access the member area.</p><form id="demoLogin"><label for="loginUser">Username</label><input id="loginUser" name="username" placeholder="Enter your username" required autocomplete="off"><label for="loginPass">Password</label><div class="login-password-field"><input id="loginPass" name="password" type="password" placeholder="Enter your password" required autocomplete="off"><button id="showPass" type="button" class="password-toggle" aria-pressed="false" aria-controls="loginPass" aria-label="Show password">SHOW</button></div><p id="loginError" role="alert" hidden></p><button type="submit" class="btn">Log in</button></form><p class="login-project-note">Student project · Use only your assigned project credentials.</p></div><div id="memberPane" hidden><h2>Hi, student!</h2><p>You are signed in. Add products from the collection to your shortlist.</p><h3>Saved products</h3><ul id="savedList"></ul><div class="actions"><a class="btn" href="products.html">Explore products</a><button type="button" class="btn outline" id="logoutBtn">Log out</button></div></div></div></section>
+<nav class="page-step-nav wrap" aria-label="Previous and next page navigation">
+  <a class="page-step-link" href="contact.html">
+    <span>← Previous page</span>
+    <strong>Contact Us</strong>
+  </a>
+  <a class="page-step-top" href="#top" aria-label="Back to top of Member Login page">↑ Back to top</a>
+  <a class="page-step-link" href="index.html">
+    <span>Next page →</span>
+    <strong>Home</strong>
+  </a>
+</nav>
+
+</main>
+    
+
+  <footer><div class="wrap footer-grid">
+  <div><a class="brand-logo" href="index.html" aria-label="Ortuseight home"><img src="images/ortuseight-logo.png" alt="Ortuseight"><span class="brand-text">ortuseight<small>SPORTS COLLECTION</small></span></a><p>Football · Futsal · Running</p><a href="https://ortuseight.com/my" target="_blank" rel="noopener">Official Ortuseight website</a></div>
+  <div><h3>Site map</h3><a href="index.html">Home</a>
+<a href="products.html">Products &amp; Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="promotion.html">Promotion</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a>
+<a href="login.html">Member login</a></div>
+  <div><h3>Project information</h3><p>IMD318 Group Project · UiTM</p><p>Student team: Muiz, Andik, Qeela and Dani</p><p>Created: <time datetime="2026-12-01">1 December 2026</time><br>Last updated: <time datetime="2026-12-15">15 December 2026</time><br>Data collected: <time datetime="2026-12-05">5 December 2026</time></p><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">Coding Reference: W3Schools ↗</a></div>
+</div><div class="wrap footer-bottom"><span>© 2026 IMD318 Student Team · Educational showcase · Not an official Ortuseight website.</span></div></footer><div id="globalUI"><dialog id="siteSearchModal" aria-labelledby="siteSearchTitle"><button class="close" aria-label="Close site search">×</button><h2 id="siteSearchTitle">Search this website</h2><label for="globalSearch">Search pages, products and services</label><input id="globalSearch" type="search" placeholder="Try football, gallery, sizing…"><ul id="siteSearchResults" aria-live="polite"></ul></dialog>
+<dialog id="notificationModal" aria-labelledby="notificationTitle"><button class="close" aria-label="Close notifications">×</button><h2 id="notificationTitle">Notifications</h2><div class="notification-item"><strong>Explore the collection</strong><p>Explore the featured collection on the Promotion page.</p><a class="link" href="promotion.html">View offers →</a></div><div class="notification-item"><strong>Member area</strong><p>Log in to save products to your shortlist.</p><a class="link" href="login.html">Open member area →</a></div><button class="btn outline" id="markRead" type="button">Mark as read</button></dialog>
+<div id="toast" role="status" aria-live="polite" hidden><span id="toastMessage"></span><button type="button" id="dismissToast" aria-label="Dismiss notification">×</button></div></div>
+<button id="backTop" class="back-top" hidden aria-label="Back to top">↑</button>
+</body>
+</html>

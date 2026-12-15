@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ortuseight | Home</title>
+    <meta name="description" content="IMD318 student showcase of the Ortuseight sports footwear collection">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="script.js" defer></script>
+  <link rel="icon" type="image/png" href="images/ortuseight-logo.png">
+</head>
+
+<body id="top"><a class="skip" href="#main">Skip to content</a>
+
+
+    <header>
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand-logo" href="index.html" aria-label="Ortuseight home"><img src="images/ortuseight-logo.png" alt="Ortuseight"><span class="brand-text">ortuseight<small>SPORTS COLLECTION</small></span></a>
+    <a id="memberLink" class="access member-entry" href="login.html">Log in</a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+    <div class="nav-links"><a href="index.html" aria-current="page">Home</a>
+<a href="products.html">Products &amp; Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="promotion.html">Promotion</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a></div>
+    <button id="musicToggle" class="access music-toggle" type="button" aria-pressed="false" title="Play or pause background music">♫ Play</button>
+    <audio id="siteMusic" src="soundtrack.wav" preload="auto" loop autoplay></audio>
+    
+  </nav>
+  <div class="utility-bar"><div class="wrap utility-inner">
+    <span class="clock-label">Malaysia time <time id="siteClock">--:--:--</time></span>
+    <div class="a11y-controls"><button id="siteSearchBtn" class="access" type="button" aria-haspopup="dialog">Search</button><button id="noticeBtn" class="access notice-btn" type="button" aria-haspopup="dialog">Notifications <span id="noticeCount">2</span></button><button id="textSize" class="access" aria-pressed="false" title="Increase text size">A+</button>
+    <button id="contrastToggle" class="access" aria-pressed="false">Contrast</button>
+    <button id="textOnlyToggle" class="access" aria-pressed="false">Text only</button></div>
+  </div></div>
+</header>
+    <main id="main" class="home-new">
+<section class="hero wrap">
+            <div class="hero-copy">
+                <p class="kicker">SPORTS FOOTWEAR / ORTUSEIGHT</p>
+                <h1>MADE FOR<br> <em>THE GAME.</em></h1>
+                <p class="lead">Find your next pair for the pitch, the indoor court or the road. Discover the Ortuseight
+                    collection.</p>
+                <div class="actions"><a class="btn" href="products.html">Explore collection</a><button class="btn outline"
+                        id="discover">About this collection</button></div>
+                <div class="hero-pagination" aria-label="Featured product slides"><button class="dot selected"
+                        data-slide="0" aria-label="Classico football" aria-pressed="true"></button><button class="dot"
+                        data-slide="1" aria-label="Catalyst futsal" aria-pressed="false"></button><button class="dot"
+                        data-slide="2" aria-label="Hyperglide running" aria-pressed="false"></button></div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-photo"><img id="heroImage" src="images/classico-black.webp"
+                        alt="Ortuseight Classico FG in black"></div>
+                <div class="hero-label">
+                    <div><span id="heroCategory">FOOTBALL</span><strong id="heroName">Classico FG</strong></div>
+                    <div class="arrows"><button id="prevSlide" aria-label="Previous product">‹</button><button
+                            id="nextSlide" aria-label="Next product">›</button></div>
+                </div>
+            </div>
+        </section>
+<section class="home-directory wrap" aria-label="Explore the site">
+  <a href="products.html"><span class="directory-title">Find your fit</span><p>Compare footwear by sport and get sizing guidance.</p><span class="directory-arrow" aria-hidden="true">↗</span></a>
+  <a href="gallery.html"><span class="directory-title">The lookbook</span><p>See the colours and design details up close.</p><span class="directory-arrow" aria-hidden="true">↗</span></a>
+  <a href="promotion.html"><span class="directory-title">Special offers</span><p>See featured product highlights and sample promotion details.</p><span class="directory-arrow" aria-hidden="true">↗</span></a>
+</section>
+
+<section class="image-map-section wrap reveal" id="collection-map" aria-labelledby="imageMapTitle">
+  <div class="image-map-heading">
+    <div><p class="kicker">PICK YOUR COLOURWAY</p><h2 id="imageMapTitle">Four looks. <em>One game.</em></h2></div>
+    <p>Explore the futsal collection through the image map. Two colourways open another page; the other two are visual showcases.</p>
+  </div>
+  <div class="image-map-panel card shadow-sm border-0">
+    <img id="collectionMapImage" class="collection-map-image" src="images/ortuseight-futsal-image-map.webp" usemap="#ortusCollectionMap"
+      alt="Four Ortuseight futsal shoe colourways in a two-by-two image map. The blue and orange shoe at top right links to futsal products. The cyan and lime shoe at bottom right links to the gallery. The green and black-red shoes are display-only." width="1440" height="960">
+    <map name="ortusCollectionMap" id="ortusCollectionMap">
+      <area shape="rect" data-coords="720,0,1440,480" coords="720,0,1440,480" href="products.html#futsal" alt="Explore the blue and orange futsal shoe in Products and Services" title="Explore Futsal Products">
+      <area shape="rect" data-coords="720,480,1440,960" coords="720,480,1440,960" href="gallery.html#lookbook" alt="View the cyan and lime futsal shoe in the Gallery" title="View the Gallery">
+    </map>
+  </div>
+  <div class="map-legend" aria-label="Image map guide">
+    <span class="map-legend-item mapped"><i></i><strong>Blue / Orange</strong> — Click to explore futsal products</span>
+    <span class="map-legend-item mapped"><i></i><strong>Cyan / Lime</strong> — Click to view the gallery</span>
+    <span class="map-legend-item display-only"><i></i><strong>Green</strong> and <strong>Black / Red</strong> — Display only</span>
+  </div>
+  <p class="map-help">Tip: move your pointer over the right-hand colourways to discover the clickable areas.</p>
+</section>
+
+<section class="media-section">
+            <div class="wrap media-grid">
+                <div>
+                    <p class="kicker">THE COLLECTION IN MOTION</p>
+                    <h2>Every sport.<br>A different rhythm.</h2>
+                    <p>Take a closer look at selected footwear and accessories in this student-edited product showcase.
+                    </p>
+                    <p>Use the music button in the header to play or pause the original background instrumental.</p>
+                </div><video controls preload="metadata" poster="images/liberte-pink.webp" src="media/collection.mp4"
+                    aria-label="Student-edited Ortuseight product slideshow"></video>
+            </div>
+        </section>
+<section class="home-social wrap"><div><h2>Stay connected.</h2><p>Follow the brand and explore the collection.</p></div><div class="actions"><a class="btn outline" href="https://www.instagram.com/ortuseight/" target="_blank" rel="noopener">Instagram ↗</a><a class="btn outline" href="https://www.tiktok.com/@ortuseightofficial" target="_blank" rel="noopener">TikTok ↗</a><a class="btn" href="about.html">About Ortuseight</a><a class="btn outline" href="login.html">Member login</a></div></section>
+
+<nav class="page-step-nav wrap" aria-label="Previous and next page navigation">
+  <a class="page-step-link" href="login.html">
+    <span>← Previous page</span>
+    <strong>Member Login</strong>
+  </a>
+  <a class="page-step-top" href="#top" aria-label="Back to top of Home page">↑ Back to top</a>
+  <a class="page-step-link" href="products.html">
+    <span>Next page →</span>
+    <strong>Products & Services</strong>
+  </a>
+</nav>
+
+</main>
+    <dialog id="aboutModal" aria-labelledby="modalTitle"><button class="close" aria-label="Close">×</button>
+        <p class="kicker">IMD318 STUDENT SHOWCASE</p>
+        <h2 id="modalTitle">Discover Ortuseight</h2>
+        <p>Explore the football, futsal and running collections in this student-created sports footwear showcase.</p><a class="btn" href="gallery.html">Browse gallery</a>
+    </dialog>
+
+  <footer><div class="wrap footer-grid">
+  <div><a class="brand-logo" href="index.html" aria-label="Ortuseight home"><img src="images/ortuseight-logo.png" alt="Ortuseight"><span class="brand-text">ortuseight<small>SPORTS COLLECTION</small></span></a><p>Football · Futsal · Running</p><a href="https://ortuseight.com/my" target="_blank" rel="noopener">Official Ortuseight website</a></div>
+  <div><h3>Site map</h3><a href="index.html">Home</a>
+<a href="products.html">Products &amp; Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="promotion.html">Promotion</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a>
+<a href="login.html">Member login</a></div>
+  <div><h3>Project information</h3><p>IMD318 Group Project · UiTM</p><p>Student team: Muiz, Andik, Qeela and Dani</p><p>Created: <time datetime="2026-12-01">1 December 2026</time><br>Last updated: <time datetime="2026-12-15">15 December 2026</time><br>Data collected: <time datetime="2026-12-05">5 December 2026</time></p><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">Coding Reference: W3Schools ↗</a></div>
+</div><div class="wrap footer-bottom"><span>© 2026 IMD318 Student Team · Educational showcase · Not an official Ortuseight website.</span></div></footer><div id="globalUI"><dialog id="siteSearchModal" aria-labelledby="siteSearchTitle"><button class="close" aria-label="Close site search">×</button><h2 id="siteSearchTitle">Search this website</h2><label for="globalSearch">Search pages, products and services</label><input id="globalSearch" type="search" placeholder="Try football, gallery, sizing…"><ul id="siteSearchResults" aria-live="polite"></ul></dialog>
+<dialog id="notificationModal" aria-labelledby="notificationTitle"><button class="close" aria-label="Close notifications">×</button><h2 id="notificationTitle">Notifications</h2><div class="notification-item"><strong>Explore the collection</strong><p>Explore the featured collection on the Promotion page.</p><a class="link" href="promotion.html">View promotion →</a></div><div class="notification-item"><strong>Member area</strong><p>Log in to save products to your shortlist.</p><a class="link" href="login.html">Open member area →</a></div><button class="btn outline" id="markRead" type="button">Mark as read</button></dialog>
+<div id="toast" role="status" aria-live="polite" hidden><span id="toastMessage"></span><button type="button" id="dismissToast" aria-label="Dismiss notification">×</button></div></div>
+<button id="backTop" class="back-top" hidden aria-label="Back to top">↑</button>
+</body>
+</html>

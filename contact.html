@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Andik Aiman Hakimi bin Mohd Afis">
+  <meta name="description" content="Contact Ortuseight Malaysia - Store Locator, Team Orders, FAQ, and Athlete Guestbook.">
+  <meta name="created" content="2026-12-01">
+  <meta name="revised" content="2026-12-14">
+  <title>Ortuseight | Contact Us</title>
+  
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="script.js" defer></script>
+  <link rel="icon" type="image/png" href="images/ortuseight-logo.png">
+</head>
+<body class="info-page contact-page" id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+  <header>
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand-logo" href="index.html" aria-label="Ortuseight home"><img src="images/ortuseight-logo.png" alt="Ortuseight"><span class="brand-text">ortuseight<small>SPORTS COLLECTION</small></span></a>
+    <a id="memberLink" class="access member-entry" href="login.html">Log in</a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+    <div class="nav-links"><a href="index.html">Home</a>
+<a href="products.html">Products &amp; Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="promotion.html">Promotion</a>
+<a href="about.html">About Us</a>
+<a href="contact.html" aria-current="page">Contact Us</a></div>
+    <button id="musicToggle" class="access music-toggle" type="button" aria-pressed="false" title="Play or pause background music">♫ Play</button>
+    <audio id="siteMusic" src="soundtrack.wav" preload="auto" loop autoplay></audio>
+    
+  </nav>
+  <div class="utility-bar"><div class="wrap utility-inner">
+    <span class="clock-label">Malaysia time <time id="siteClock">--:--:--</time></span>
+    <div class="a11y-controls"><button id="siteSearchBtn" class="access" type="button" aria-haspopup="dialog">Search</button><button id="noticeBtn" class="access notice-btn" type="button" aria-haspopup="dialog">Notifications <span id="noticeCount">2</span></button><button id="textSize" class="access" aria-pressed="false" title="Increase text size">A+</button>
+    <button id="contrastToggle" class="access" aria-pressed="false">Contrast</button>
+    <button id="textOnlyToggle" class="access" aria-pressed="false">Text only</button></div>
+  </div></div>
+</header>
+
+
+  <main id="main" class="wrap info-content">
+    <section class="gallery-intro info-intro"><p class="kicker">CONTACT &amp; SUPPORT</p><h1>Contact Us<span>.</span></h1><p class="lead">Questions about footwear or our student showcase?</p></section>
+    <div class="grid-3" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+      
+      <!-- Interactive Contact Form -->
+      <div class="card">
+        <h3>Send an Inquiry</h3>
+        <form onsubmit="submitContactForm(event)" style="margin-top:15px;">
+          <div class="form-group">
+            <label for="contactName">Full Name</label>
+            <input type="text" id="contactName" required placeholder="e.g., Muhammad Amirul">
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" required placeholder="amirul@email.com">
+          </div>
+          <div class="form-group">
+            <label for="contactSubject">Inquiry Category</label>
+            <select id="contactSubject">
+              <option value="Shoe Sizing & Stock">Shoe Sizing &amp; Stock Availability</option>
+              <option value="Custom Boot iD">Custom Name/Flag Boot Printing</option>
+              <option value="Club & Team Sponsorship">Futsal/Football Club Bulk Order</option>
+              <option value="Warranty Claim">Sole &amp; Stitching Warranty</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="contactMsg">Message</label>
+            <textarea id="contactMsg" rows="4" required placeholder="Tell us your shoe model and UK/EUR size..."></textarea>
+          </div>
+          <button type="submit" class="btn" style="width:100%;">Send Message</button>
+<p class="demo-note">Academic demo only. Inquiries are not sent to Ortuseight.</p>
+        </form>
+      </div>
+
+      <!-- Flagship Store & Map -->
+      <div class="card contact-connect">
+        <h3>Connect with Ortuseight</h3>
+        <p>Follow the latest collections, news and product updates.</p>
+        <div class="social-grid">
+          <a class="social-tile" href="https://www.instagram.com/ortuseight/" target="_blank" rel="noopener noreferrer" aria-label="Open Ortuseight Instagram in a new tab">
+            <span class="social-icon instagram-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span>
+            <strong>Instagram</strong><small>@ortuseight</small>
+          </a>
+          <a class="social-tile" href="https://www.tiktok.com/@ortuseightofficial" target="_blank" rel="noopener noreferrer" aria-label="Open Ortuseight TikTok in a new tab">
+            <span class="social-icon tiktok-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-3.9V2h-3.45v13.67a2.9 2.9 0 1 1-2-2.75V9.4a6.35 6.35 0 1 0 5.45 6.27V8.73A8.2 8.2 0 0 0 20.6 10V6.69z"/></svg></span>
+            <strong>TikTok</strong><small>@ortuseightofficial</small>
+          </a>
+          <a class="social-tile" href="https://ortuseight.com/my" target="_blank" rel="noopener noreferrer" aria-label="Open official Ortuseight website">
+            <span class="social-icon website-icon"><img src="images/ortuseight-logo.png" alt=""></span>
+            <strong>Website</strong><small>Ortuseight</small>
+          </a>
+        </div>
+        <div class="contact-location">
+          <h3>Location Map</h3>
+          <p><strong>LaLaport BBCC, Kuala Lumpur</strong><br><small>Location reference from the original project. Confirm current store availability before visiting.</small></p>
+          <iframe class="contact-map" title="Map of the LaLaport BBCC area, Kuala Lumpur" src="https://www.openstreetmap.org/export/embed.html?bbox=101.7060%2C3.1380%2C101.7120%2C3.1420&amp;layer=mapnik" loading="lazy"></iframe>
+          <a class="map-directions" href="https://www.google.com/maps/search/?api=1&amp;query=LaLaport+BBCC+Kuala+Lumpur" target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive Guestbook Section -->
+    <section style="margin-top:40px;">
+      <h2 class="section-title">Athlete Guestbook &amp; Player Reviews</h2>
+      <div class="grid-3" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+        <div class="card">
+          <h3>Post a Player Review</h3>
+          <form onsubmit="addGuestbookEntry(event)" style="margin-top:12px;">
+            <div class="form-group">
+              <label for="guestName">Player / Customer Name</label>
+              <input type="text" id="guestName" required placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label for="guestRating">Rating</label>
+              <select id="guestRating">
+                <option value="★★★★★ 5/5">★★★★★ 5/5 - Match Ready</option>
+                <option value="★★★★ 4/5">★★★★ 4/5 - Great Comfort</option>
+                <option value="★★★ 3/5">★★★ 3/5 - Good</option>
+                <option value="★★ 2/5">★★ 2/5 - Not Bad</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="guestMsg">Review</label>
+              <textarea id="guestMsg" rows="3" required placeholder="Share how your Ortuseight shoes perform on court/field..."></textarea>
+            </div>
+            <button type="submit" class="btn">Submit Review</button>
+<p class="demo-note">Reviews are saved in this browser session only. A confirmation alert appears after submitting.</p>
+          </form>
+        </div>
+
+        <div id="guestbookList">
+          <div class="card" style="margin-bottom:12px;">
+            <strong>Hakim  (Futsal Pivot)</strong> <span class="badge">★★★★★ 5/5</span>
+            <p style="margin-top:6px;">"Jogosala Rampage has unbeatable toe-poke power and grip on parquet courts. Best futsal shoe under RM 250!"</p>
+            <small>Example review (academic demo)</small>
+          </div>
+          <div class="card">
+            <strong>Liyana (10K Runner)</strong> <span class="badge">★★★★★ 5/5</span>
+            <p style="margin-top:6px;">"Hyperblast Encore feels super bouncy and light during tempo runs. Zero heel slippage."</p>
+            <small>Example review (academic demo)</small>
+          </div>
+          <div class="card">
+            <strong>Faris (10K Runner)</strong> <span class="badge">★★★★ 4/5</span>
+            <p style="margin-top:6px;">"Feels comfy and might rebuy it"</p>
+            <small>Example review (academic demo)</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section reveal" style="margin-top:40px;">
+      <div class="faq-heading"><p class="kicker">NEED TO KNOW?</p><h2 class="section-title">Footwear &amp; sizing FAQs</h2></div>
+      <div class="accordion ortus-faq" id="faqAccordion">
+        <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="false" aria-controls="faqOne">1. How do I choose the correct shoe size?</button></h3><div id="faqOne" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Measure both feet while standing and compare the longer measurement with the size guide for the exact model. Fit can vary between designs.</div></div></div>
+        <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">2. What is the difference between FG, IN and TF outsoles?</button></h3><div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body"><strong>FG (Firm Ground):</strong> Studded outsole for natural grass. <strong>IN (Indoor):</strong> Flat outsole for indoor futsal courts. <strong>TF (Turf):</strong> Multi-studded outsole for synthetic turf.</div></div></div>
+        <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">3. How should I care for my sports shoes?</button></h3><div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Remove loose dirt after use, air-dry the shoes naturally and avoid prolonged direct heat. Follow any care instructions supplied with the specific model.</div></div></div>
+      </div>
+    </section>
+  
+<nav class="page-step-nav wrap" aria-label="Previous and next page navigation">
+  <a class="page-step-link" href="about.html">
+    <span>← Previous page</span>
+    <strong>About Us</strong>
+  </a>
+  <a class="page-step-top" href="#top" aria-label="Back to top of Contact Us page">↑ Back to top</a>
+  <a class="page-step-link" href="login.html">
+    <span>Next page →</span>
+    <strong>Member Login</strong>
+  </a>
+</nav>
+
+</main>
+
+  <dialog id="ortusModal" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="close" type="button" aria-label="Close">&times;</button>
+      <h3 id="modalTitle" style="color:var(--burgundy); margin-bottom:10px;"></h3>
+      <p id="modalBody"></p>
+    </div>
+  </dialog>
+
+  <footer><div class="wrap footer-grid">
+  <div><a class="brand-logo" href="index.html" aria-label="Ortuseight home"><img src="images/ortuseight-logo.png" alt="Ortuseight"><span class="brand-text">ortuseight<small>SPORTS COLLECTION</small></span></a><p>Football · Futsal · Running</p><a href="https://ortuseight.com/my" target="_blank" rel="noopener">Official Ortuseight website</a></div>
+  <div><h3>Site map</h3><a href="index.html">Home</a>
+<a href="products.html">Products &amp; Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="promotion.html">Promotion</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact Us</a>
+<a href="login.html">Member login</a></div>
+  <div><h3>Project information</h3><p>IMD318 Group Project · UiTM</p><p>Student team: Muiz, Andik, Qeela and Dani</p><p>Created: <time datetime="2026-12-01">1 December 2026</time><br>Last updated: <time datetime="2026-12-15">15 December 2026</time><br>Data collected: <time datetime="2026-12-05">5 December 2026</time></p><a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">Coding Reference: W3Schools ↗</a></div>
+</div><div class="wrap footer-bottom"><span>© 2026 IMD318 Student Team · Educational showcase · Not an official Ortuseight website.</span></div></footer><div id="globalUI"><dialog id="siteSearchModal" aria-labelledby="siteSearchTitle"><button class="close" aria-label="Close site search">×</button><h2 id="siteSearchTitle">Search this website</h2><label for="globalSearch">Search pages, products and services</label><input id="globalSearch" type="search" placeholder="Try football, gallery, sizing…"><ul id="siteSearchResults" aria-live="polite"></ul></dialog>
+<dialog id="notificationModal" aria-labelledby="notificationTitle"><button class="close" aria-label="Close notifications">×</button><h2 id="notificationTitle">Notifications</h2><div class="notification-item"><strong>Explore the collection</strong><p>Explore the featured collection on the Promotion page.</p><a class="link" href="promotion.html">View offers →</a></div><div class="notification-item"><strong>Member area</strong><p>Log in to save products to your shortlist.</p><a class="link" href="login.html">Open member area →</a></div><button class="btn outline" id="markRead" type="button">Mark as read</button></dialog>
+<div id="toast" role="status" aria-live="polite" hidden><span id="toastMessage"></span><button type="button" id="dismissToast" aria-label="Dismiss notification">×</button></div></div>
+<button id="backTop" class="back-top" hidden aria-label="Back to top">↑</button>
+</body>
+</html>

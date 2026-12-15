@@ -1,0 +1,53 @@
+IMD318 RUBRIC CHECKLIST — ORTUSEIGHT
+
+CONTENT & VISUAL APPEARANCE
+[✓] Interactivity: contact form demo, guestbook, login, saved products, search, filters
+[✓] Multimedia: background audio and product video
+[✓] Animation: carousel transitions, hover effects, scroll reveal
+[✓] Scripts: JavaScript, DOM, jQuery, Bootstrap components
+[✓] Stylesheets: Bootstrap 5 and custom CSS
+
+FORMAT & PRESENTATION
+[✓] Original Ortuseight-themed design and consistent layout
+
+DESIGN
+[✓] Clear navigation across all seven pages
+[✓] Responsive layout for desktop, tablet and mobile
+[✓] Readable buttons, labels and colour contrast controls
+[✓] Image map with two clickable regions and two display-only regions
+[✓] Product table and Bootstrap styling
+[✓] Back-to-top and in-page anchors
+
+OTHERS
+[✓] Login demonstration
+[✓] Notification modal and toast alerts
+[✓] Bootstrap FAQ accordion
+[✓] Product filters, image lightbox, guestbook and tabs
+
+BONUS / FINAL SUBMISSION TASKS
+[ ] Upload to GitHub Pages / web hosting and test the live URL
+[ ] Verify all team names, student IDs and lecturer-required details
+[ ] Test all pages in the browser on the final computer
+
+Important: checkboxes indicate features included in the project files, not guaranteed marks. Hosting and final browser testing must be completed by the group.
+
+[✓] Previous / Next page navigation on every page
+[✓] Visible Back to Top anchor on every page
+[✓] Progressive enhancement keeps content visible if scripts fail
+
+[✓] Actual member photos added for Andik, Raja Nur Aqeelah and Dania Athirah
+[✓] Full names corrected to title case on team cards and profile popups
+[✓] IMD318 course label retained on each team card
+
+[✓] Products & Services: ordered list, unordered list and star-shaped custom marker list (shopping guide).
+[!] Suggested purchase order and featured products are examples, not verified sales data.
+
+FINAL TECHNICAL RUBRIC ADDITIONS
+[✓] Data collection date: 5 December 2026 (team supplied), on all seven pages.
+[✓] Superscript, subscript, preformatted, abbreviation, bold/italic/underline/colour: Products & Services sizing example.
+[✓] Native alert(): submit a guestbook review on Contact Us.
+[ ] External assistive-technology link: omitted at the team's request; built-in accessibility controls remain.
+[✓] Local linked photo thumbnails: Gallery.
+[✓] Author/copyright notice on all pages; actual student IDs and author contact details must be supplied by the group if required.
+[ ] Java Applets: obsolete, not implemented; use JavaScript, DOM, jQuery, Bootstrap instead.
+[ ] Public hosting and genuine external backlink: group must arrange after verifying publication permission.
